@@ -32,3 +32,6 @@ Build me an interactive ROI calculator for business owners considering AI automa
 - estimated time saved with automation (assume 60% reduction)  
 - estimated annual savings in dollars 
 - a simple ROI metric if they invested $ 5,000 in automation setup
+
+### link :
+https://claude.ai/artifact/WdaaadUxQgH5kFg5yyNfYP
